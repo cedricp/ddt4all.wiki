@@ -21,4 +21,8 @@ DDT4all is a DDT2000 clone able to parse DDT2000's database, create/modify your 
 
 # How to access multimedia (CAN) bus
 
-TODO
+For connection to CAN2, connect your ELM CAN-L with OBD pin 13 and ELM CAN-H with OBD pin 12.
+These ECUs are connected via CAN2: radio, navigation and multimedia interface.
+Here is a extensive Russian blog on this topic:  https://www.drive2.ru/l/468057702971474426/
+
+
