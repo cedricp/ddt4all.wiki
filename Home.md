@@ -25,4 +25,7 @@ For connection to CAN2, connect your ELM CAN-L with OBD pin 13 and ELM CAN-H wit
 These ECUs are connected via CAN2: radio, navigation and multimedia interface.
 Here is a extensive Russian blog on this topic:  https://www.drive2.ru/l/468057702971474426/
 
+# Tutorials on youtube
 
+[Scenic/Megane 2 Key programming](https://www.youtube.com/watch?v=Dxvs3uBBwFk)
+[ddt4all key learning & Zedbull + EFfI Virginize](https://www.youtube.com/watch?v=rQrLJenjVHM)
