@@ -2,10 +2,9 @@ Welcome to the ddt4all wiki!
 
 # Introduction
 
-DDT4all is a DDT2000 clone able to parse DDT2000's database, create/modify your own ECU parameters screens and connect to your vehicle with a cheap ELM327 cable.
+DDT4all is a DDT2000 clone to create/modify your own ECU parameters screens and connect to your vehicle with a cheap ELM327 cable.
 
 # Recommended Hardware
-
 
 * OBDLink SX (STN1110 chip)
 * ELM327 USB (with original PIC18F25K80 chip)
