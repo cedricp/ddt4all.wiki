@@ -1,0 +1,17 @@
+# Download
+You can download an Android port application here : 
+[DOWNLOAD LINK](https://drive.google.com/open?id=1TGssNIDSOcHjgLtfa388xc-mLUxeoZgF)
+
+# Installation
+Install the APK with **adb** Android tool or directly on the phone.
+
+You must install a zipped database on your device storage (internal or external). You can use the **zip database** feature of DDT4All to build it. There is no support for XML file right now.
+
+# ELM requirements
+You can connect with any good quality bluetooth _ELM327_ (with original **PIC18F2480**). Open the application, click the **SELECT BLUETOOTH DEVICE** button and choose your dongle from the list.
+
+# Connecting to ECU
+Click the magnifier button and select vehicle type, then select an ECU type (ECM, AIRBAG, etc.) in the list. You can now manually select an ECU from the list  or (better solution) click on **AUTO IDENTIFY** to let the application choose the best ECU file to use.
+
+# License
+You can use it freely, but you're limited to read operation (screens and DTC). You can't do parameter change or DTC clear. Contact me to register and unlock these features with the request code. To know your request code, click on the padlock icon.
