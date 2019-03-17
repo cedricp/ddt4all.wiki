@@ -15,6 +15,7 @@ Development is in beta stage. I tested a lot of functionalities, but be careful.
 
 # ELM requirements
 You can connect with any good quality bluetooth _ELM327_ (with original **PIC18F2480**). Open the application, click the **SELECT BLUETOOTH DEVICE** button and choose your dongle from the list.
+Tested with a KW902 successfully.
 
 # Connecting to ECU
 Click the magnifier button and select vehicle type, then select an ECU type (ECM, AIRBAG, etc.) in the list. You can now manually select an ECU from the list  or (better solution) click on **AUTO IDENTIFY** to let the application choose the best ECU file to use.
