@@ -6,6 +6,12 @@ You can download an Android port application here :
 Install the APK with **adb** Android tool or directly on the phone.
 
 You must install a zipped database on your device storage (internal or external). You can use the **zip database** feature of DDT4All to build it. There is no support for XML file right now.
+The database is JSON formatted and the zip archive file name must be **ecu.zip**
+You can place it anywhere you want on your device (external or internal) storage.
+
+# Warning
+
+Development is in beta stage. I tested a lot of functionalities, but be careful. There's no data logging yet.
 
 # ELM requirements
 You can connect with any good quality bluetooth _ELM327_ (with original **PIC18F2480**). Open the application, click the **SELECT BLUETOOTH DEVICE** button and choose your dongle from the list.
