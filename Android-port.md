@@ -1,5 +1,5 @@
 # Download
-You can download an Android port application here : 
+You can download the Android application here : 
 [DOWNLOAD LINK](https://drive.google.com/open?id=1TGssNIDSOcHjgLtfa388xc-mLUxeoZgF)
 
 # Installation
@@ -11,7 +11,7 @@ You can place it anywhere you want on your device (external or internal) storage
 
 # Warning
 
-Development is in beta stage. I tested a lot of functionalities, but be careful. There's no data logging yet.
+Development is in beta stage. I tested a lot of functionalities, but be careful. There's no data logging yet. The source code is not available.
 
 # ELM requirements
 You can connect with any good quality bluetooth _ELM327_ (with original **PIC18F2480**). Open the application, click the **SELECT BLUETOOTH DEVICE** button and choose your dongle from the list.
