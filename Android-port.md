@@ -2,6 +2,11 @@
 You can download the Android application here : 
 [DOWNLOAD LINK](https://drive.google.com/open?id=1TGssNIDSOcHjgLtfa388xc-mLUxeoZgF)
 
+If you want to unlock the application, make a donation (according to your possibilities)
+
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=cedricpaille%40gmail%2ecom&lc=CY&item_name=codetronic&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
+
+
 # Installation
 Install the APK with **adb** Android tool or directly on the phone.
 
