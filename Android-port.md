@@ -2,15 +2,22 @@
 You can download the Android application here : 
 
 [DOWNLOAD LINK V1.0](https://drive.google.com/open?id=1TGssNIDSOcHjgLtfa388xc-mLUxeoZgF)
+* First release
 
 [DOWNLOAD LINK V1.1](https://drive.google.com/open?id=1hkR73ZqzHaDlRlgcPo6N3X7L6G5_qDiz)
 * Added Spanish, Italian, French, Russian language
 * Data logging
 * Can settings (timeout)
 
-If you want to unlock the application, consider making a donation (according to your possibilities). I don't want to make money with it, but development process is painful and I need new hardware to test it correctely.
+[DOWNLOAD LINK V1.3](https://drive.google.com/open?id=1UtMQ8x5T-r4N8edSu36I1b6sNG7pBrUY)
+* Added Deutch, Slovak and Turkish language
+* WiFi support (Work in progress)
+* KWP2000 auto identification
+* Various fixes
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=cedricpaille%40gmail%2ecom&lc=CY&item_name=codetronic&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
+
+If you want to unlock the application, consider making a donation (according to your possibilities). I don't want to make money with it, but development process time consuming and I need new hardware to test it correctely.
 
 
 # Installation
