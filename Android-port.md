@@ -43,5 +43,10 @@ Tested with a KW902 successfully.
 # Connecting to ECU
 Click the magnifier button and select vehicle type, then select an ECU type (ECM, AIRBAG, etc.) in the list. You can now manually select an ECU from the list  or (better solution) click on **AUTO IDENTIFY** to let the application choose the best ECU file to use.
 
+# Tips
+* Autorefresh by long-clicking refresh icon (to read live engine parameters for exemple)
+* Read DTC by clicking heart button
+* Clear DTC by clicking the wrench button
+
 # License
 You can use it freely, but you're limited to read operation (screens and DTC). You can't do parameter change or DTC clear. Contact me to register and unlock these features with the request code. To know your request code, click on the padlock icon.
