@@ -15,7 +15,7 @@ You can download the Android application here :
 * KWP2000 auto identification
 * Various fixes
 
-[DOWNLOAD LINK V1.4](https://drive.google.com/open?id=18UxmYsqZcNyJNkagMM_QI5LyEnhIiABO]
+[DOWNLOAD LINK V1.4](https://drive.google.com/open?id=18UxmYsqZcNyJNkagMM_QI5LyEnhIiABO)
 * Fix WiFi connection for Android 8.0+
 * Added more languages
 
