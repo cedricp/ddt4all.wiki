@@ -19,6 +19,9 @@ You can download the Android application here :
 * Fix WiFi connection for Android 8.0+
 * Added more languages
 
+[DOWNLOAD LINK V1.5](https://drive.google.com/open?id=1dN4aCzRDMO6jP8AKpCkQz5OjArgx_EN5)
+* Fix database search bug (Turkish language)
+* Add font size overrride preference
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=cedricpaille%40gmail%2ecom&lc=CY&item_name=codetronic&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
 
