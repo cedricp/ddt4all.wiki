@@ -23,6 +23,11 @@ You can download the Android application here :
 * Fix database search bug (Turkish language)
 * Add font size overrride preference
 
+[DOWNLOAD LINK V1.6](https://drive.google.com/open?id=14hf-nFOS3AWn9Zp6H9J39z0GAlSIX8ky)
+* Fixed font size (no more DPI dependency)
+* Remove a bug with Turkish language (cannot find ecu.zip file)
+* Trunkate large floating numbers in widgets
+
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=cedricpaille%40gmail%2ecom&lc=CY&item_name=codetronic&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
 
 If you want to unlock the application, consider making a donation (according to your possibilities). I don't want to make money with it, but development process time consuming and I need new hardware to test it correctely.
