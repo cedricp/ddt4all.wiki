@@ -33,6 +33,8 @@ You can download the Android application here :
 If you want to unlock the application, consider making a donation (according to your possibilities). I don't want to make money with it, but development process time consuming and I need new hardware to test it correctely.
 
 
+***
+
 # Installation
 Install the APK with **adb** Android tool or directly on the phone.
 
@@ -40,9 +42,14 @@ You must install a zipped database on your device storage (internal or external)
 The database is JSON formatted and the zip archive file name must be **ecu.zip**
 You can place it anywhere you want on your device (external or internal) storage.
 
+***
+
 # Warning
 
-Development is in beta stage. I tested a lot of functionalities, but be careful. There's no data logging yet. The source code is not available.
+Development is in beta stage. I tested a lot of functionalities, but be careful. The source code is not available.
+
+
+***
 
 # ELM requirements
 You can connect with any good quality bluetooth _ELM327_ (with original **PIC18F2480**). Open the application, click the **SELECT BLUETOOTH DEVICE** button and choose your dongle from the list.
@@ -51,10 +58,14 @@ Tested with a KW902 successfully.
 # Connecting to ECU
 Click the magnifier button and select vehicle type, then select an ECU type (ECM, AIRBAG, etc.) in the list. You can now manually select an ECU from the list  or (better solution) click on **AUTO IDENTIFY** to let the application choose the best ECU file to use.
 
+***
+
 # Tips
 * Autorefresh by long-clicking refresh icon (to read live engine parameters for exemple)
 * Read DTC by clicking heart button
 * Clear DTC by clicking the wrench button
+
+***
 
 # License
 You can use it freely, but you're limited to read operation (screens and DTC). You can't do parameter change or DTC clear. Contact me to register and unlock these features with the request code. To know your request code, click on the padlock icon.
