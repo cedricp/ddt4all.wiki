@@ -50,6 +50,13 @@ You can place it anywhere you want on your device (external or internal) storage
 
 ***
 
+# Known issues
+
+* On Android 9+, if you can't connect to a WiFi ELM device, enable location service in your Android settings.
+* Some WiFi ELM sometimes bug and overflows input buffer (not my fault)
+
+***
+
 # Warning
 
 Development is in beta stage. I tested a lot of functionalities, but be careful. The source code is not available.
