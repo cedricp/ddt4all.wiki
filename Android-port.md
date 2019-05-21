@@ -32,7 +32,7 @@ You can download the Android application here :
 * Added Catalan(Spain) Language
 * Keep connection alive between activities
 * Speed up
-* Some ELM WiFi sometimes bug and send data that overflows the input buffer, to prevent this issue, the ELM is disconnected and reconnected (An oferflow warning is logged in the log view). Nothing I can really do better so far.
+* Some ELM WiFi sometimes bug and send data that overflows the input buffer, to prevent this issue, the ELM is disconnected and reconnected (An overflow warning is logged in the log view). Nothing I can really do better so far.
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=cedricpaille%40gmail%2ecom&lc=CY&item_name=codetronic&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
 
