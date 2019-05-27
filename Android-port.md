@@ -34,6 +34,9 @@ You can download the Android application here :
 * Speed up
 * Some ELM WiFi sometimes bug and send data that overflows the input buffer, to prevent this issue, the ELM is disconnected and reconnected (An overflow warning is logged in the log view). Nothing I can really do better so far.
 
+[DOWNLOAD LINK V1.71](https://drive.google.com/open?id=1Yz37KSwuhPPdf6ZYSu5vO855iNcvR1yp)
+* Remove crash at startup
+
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=cedricpaille%40gmail%2ecom&lc=CY&item_name=codetronic&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
 
 If you want to unlock the application, consider making a donation (according to your possibilities). I don't want to make money with it, but development process is time consuming and I need new hardware to test it correctly.
