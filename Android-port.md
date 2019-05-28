@@ -37,7 +37,7 @@ You can download the Android application here :
 [DOWNLOAD LINK V1.71](https://drive.google.com/open?id=1Yz37KSwuhPPdf6ZYSu5vO855iNcvR1yp)
 * Remove crash at startup
 
-[DOWNLOAD LINK V1.71](https://drive.google.com/open?id=1CLzjQdQEf-jCRW_v6a7SwTfAzbWkOc2O)
+[DOWNLOAD LINK V1.72](https://drive.google.com/open?id=1CLzjQdQEf-jCRW_v6a7SwTfAzbWkOc2O)
 * Attempt to fix locale decimal format issue
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=cedricpaille%40gmail%2ecom&lc=CY&item_name=codetronic&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
