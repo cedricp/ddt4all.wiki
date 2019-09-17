@@ -54,6 +54,11 @@ You can download the Android application here :
 [DOWNLOAD LINK V1.74c](https://drive.google.com/open?id=1SfXuKAFy-hMAeKcL0CCwb_aMZ0Hh4qWN)
 * Fixed crash at startup with bluetooth
 
+[DOWNLOAD LINK V1.8](https://drive.google.com/open?id=1aZnIAV_ZTXWfIh1r5xMQIheea8DC50PC)
+* Added USB device
+* Added software flow control (disabled by default, no fully tested yet, use at your own risk)
+* Removed some crashes
+
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=cedricpaille%40gmail%2ecom&lc=CY&item_name=codetronic&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
 
 If you want to unlock the application, consider making a donation (according to your possibilities). I don't want to make money with it, but development process is time consuming and I need new hardware to test it correctly.
