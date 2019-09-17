@@ -55,7 +55,7 @@ You can download the Android application here :
 * Fixed crash at startup with bluetooth
 
 [DOWNLOAD LINK V1.8](https://drive.google.com/open?id=1aZnIAV_ZTXWfIh1r5xMQIheea8DC50PC)
-* Added USB device
+* Added USB device (WIP)
 * Added software flow control (disabled by default, no fully tested yet, use at your own risk)
 * Removed some crashes
 * Copy log file in "download" directory instead of showing it.
