@@ -60,7 +60,12 @@ You can download the Android application here :
 * Removed some crashes
 * Copy log file in "download" directory instead of showing it.
 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=cedricpaille%40gmail%2ecom&lc=CY&item_name=codetronic&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
+[DOWNLOAD LINK V1.81](https://drive.google.com/open?id=1Dk-mOfhzajQYmsYNjptWFEygpCFLCPBl)
+* Fix little endian ECU parameters reading
+* Faster USB connection
+* Removed license lock (no registration required)
+
+Don't forget to [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=cedricpaille%40gmail%2ecom&lc=CY&item_name=codetronic&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted) !
 
 If you want to unlock the application, consider making a donation (according to your possibilities). I don't want to make money with it, but development process is time consuming and I need new hardware to test it correctly.
 
