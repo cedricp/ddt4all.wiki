@@ -67,7 +67,7 @@ You can download the Android application here :
 
 [DOWNLOAD LINK V1.9](https://drive.google.com/file/d/1emtLgzAy86bBC1FuXAcBdXkYrGyUNP50/view?usp=share_link)
 
-[DOWNLOAD LINK V2.0](https://github.com/cedricp/ecutweaker/releases/tag/v2.4)
+[DOWNLOAD LINK V2.4](https://github.com/cedricp/ecutweaker/releases/tag/v2.4)
 * GitHub releases (uses debug build)
 
 ### New android versions
